@@ -1,0 +1,492 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    
+}
+
+.main {
+    height: 20vh;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.main ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    list-style: none;
+
+}
+
+.main li {
+    margin-top: 25px;
+    font-size: larger;
+}
+
+.main h2 {
+    margin: 50px 60px 20px 60px;
+    color: rgb(87, 87, 247);
+}
+
+.slider {
+
+    width: 100%;
+    height: 100vh;
+    background-color: coral;
+    /* border: 3px dotted blue;  */
+    overflow: hidden;
+    position: relative;
+    
+
+}
+
+.slides {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid rgb(255, 255, 255);
+    overflow: hidden;
+    animation: slider 10s ease infinite;
+    
+    
+}
+
+.slides img {
+    width: 100%;
+    
+    /* border-bottom: 20px rgb(177, 0, 0); */
+    /* animation: slider, 2s; */
+}
+
+/* @keyframes slider {
+    0% {
+        transform: translate(0px);
+    }
+
+    20% {
+        transform: translate(-500px)
+    }
+
+
+    40% {
+        transform: translate(-1000px)
+    }
+
+    60% {
+        transform: translate(-1500px)
+    }
+
+    80% {
+        transform: translate(-2200px)
+    }
+
+
+    100% {
+        transform: translate(0px);
+    }
+
+} */
+
+.absolute{
+    /* display: flex;
+    /* align-items: center; */
+    /* text-align: center; */
+    /* justify-content: center; */
+    /* flex-direction: column; */ 
+    height: 300px;
+    width: 500px;
+    background-color: #ffffff;
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    z-index: 1;
+    /* opacity: 0.9; */
+}
+.absolute h1{
+    margin: 40px 20px 20px 40px;
+    font-size: 40px;
+    font-weight: 100;
+
+}
+.absolute h3{
+    margin:40px 20px 20px 40px ;
+    font-weight: 100;
+}
+
+.absolute button{
+      margin:40px 20px 20px 40px ;
+      height: 50px;
+      width: 120px;
+      background-color: rgb(106, 106, 255);
+      color: #ffffff;
+      font-weight: 700;
+      border-radius: 10px;
+      
+
+}
+
+/* .box {
+    height: 300px;
+    width: 400px;
+    background-color: aqua;
+    position: relative;
+
+
+} */
+
+.heading {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    /* margin-top: 50px; */
+}
+
+.heading h2 {
+    margin: 10px 20px 30px 250px;
+    font-size: xx-large;
+}
+
+.heading h3 {
+    margin: 10px 20px 30px 850px;
+    font-size: medium;
+}
+
+.kitchen {
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    /* grid-template-rows: repeat(2,1fr); */
+    gap: 50px;
+    /* align-items: center;
+    margin-left: 200px; */
+}
+
+.kitchen img {
+    height: 300px;
+    width: 350px;
+    transition: all 2s ease;
+    border-radius: 10px;
+    /* margin-bottom: 400px; */
+    /* margin-left: 50px; */
+     /* gap: 100px;  */
+}
+
+.card{
+    border: 1px solid black;
+    background-image: url(./Screenshot\ \(16\).png);
+    background-size: cover;
+    /* gap: 100px; */
+
+}
+
+.kitchen img:hover {
+    transform: translateY(-30px);
+    cursor: pointer;
+}
+
+p {
+    margin: 10px 10px 10px 10px;
+    /* padding: ; */
+
+}
+
+.blue {
+    /* display: flex; */
+    height: 900px;
+    width: 100%;
+    background-color: rgb(62, 100, 255);
+}
+
+.do {
+    color: aliceblue;
+    /* text-align: center;
+   justify-content: center; */
+    color: rgb(255, 255, 255);
+    gap: 500px;
+    /* margin: 60px 20px 30px 150px; */
+
+}
+
+.do h2{
+    color: rgb(255, 255, 255);
+    gap: 500px;
+      margin: 60px 20px 30px 150px;
+}
+.do p{
+    margin: 30px 20px 30px 150px;
+}
+
+.box{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-rows: repeat(2, auto auto); */
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    border: 2px black;
+    border-radius: 10px;
+    margin-left: 100px;
+    height: 350px;
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    /* gap: 20px; */
+}
+.icon{
+    height: 100px;
+    width: 50px;
+}
+.we{
+    margin: 70px 30px 40px 60px;
+    font-size: medium;
+    font-weight: 500;
+}
+.para{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.para h4{
+    position: relative;
+    top: 30%;
+    right: 25%;
+}
+.footer{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    background-color:rgb(246, 245, 245);
+}
+
+.about{
+    text-align: center;
+    /* align-items: center;
+    justify-content: center; */
+    height: 100%;
+    width: 34%;
+    /* background-color: azure; */
+}
+.about h1{
+margin-top: 100px;
+margin-right: 100px;
+font-size: large;
+font-weight: 500;
+
+}
+.about p{
+    margin-left: 100px;
+    margin-top: 40px;
+    font-size: medium;
+font-weight: 100;
+color: grey;
+}
+
+.features{
+   height: 100%;
+    width: 33%;
+    /* background-color: rgb(255, 255, 255); */
+}
+
+.features h1{
+    margin-top: 100px;
+margin-left: 100px;
+font-size: large;
+font-weight: 500;
+
+}
+
+.features ul{
+    margin: 40px 30px 0px 100px;
+
+
+}
+
+.features ul li{
+    list-style: none;
+        font-size: medium;
+font-weight: 100;
+color: grey;
+
+}
+
+.email{
+   height: 100%;
+    width: 33%;
+    /* background-color: rgb(0, 255, 255); */
+}
+
+.email h1{
+       margin-top: 100px;
+margin-left: 100px;
+font-size: large;
+font-weight: 500; 
+}
+
+.email input{
+    height: 40px;
+    width: 300px;
+    padding: 20px;
+    /* border-radius: 10px; */
+}
+.email button{
+        height: 50px;
+    width: 100px;
+    /* padding: 30px; */
+    border-radius: 4px;
+    background-color: rgb(57, 57, 255);
+    color: white;
+    font-size: large;
+font-weight: 300; 
+
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+/* 1. Laptop aur Tablets ke liye (Screen size 1024px tak) */
+@media (max-width: 1024px) {
+    .heading h2 { margin-left: 50px; }
+    .heading h3 { margin-left: 150px; }
+    
+    .absolute {
+        left: 10%;
+        width: 80%;
+    }
+}
+
+/* 2. Mobile Screens ke liye (Screen size 768px tak) */
+@media (max-width: 768px) {
+    
+    /* Navigation Adjustments */
+    .main {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .main ul {
+        flex-direction: column; /* Menu items ek ke niche ek */
+        gap: 15px;
+    }
+
+    .main h2 {
+        margin: 20px 0;
+        order: -1; /* Logo ko sabse upar dikhane ke liye */
+    }
+
+    /* Hero Section (Interior Design Box) */
+    .slider {
+        height: 60vh; /* Mobile par screen choti rakhein */
+    }
+
+    .slides, .slides img {
+        height: 60vh;
+    }
+
+    .absolute {
+        top: 10%;
+        left: 5%;
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .absolute h1 { font-size: 30px; margin: 10px; }
+    .absolute h3 { margin: 10px; }
+    .absolute button { margin: 20px 10px; }
+
+    /* Heading Adjustments */
+    .heading {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .heading h2, .heading h3 {
+        margin: 10px 0;
+    }
+
+    /* Kitchen Grid - 2 columns se 1 column */
+    .kitchen {
+        grid-template-columns: 1fr;
+        height: auto;
+        padding: 20px;
+        justify-items: center; /* Items ko center karne ke liye */
+    }
+
+    .kitchen img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Blue Section (What We Do) */
+    .blue {
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .do h2, .do p {
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+    }
+
+    /* Services Cards Grid - 3 columns se 1 column */
+    .box {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .card {
+        margin-left: 0; /* Left margin hata dein */
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    /* Testimonial/Para section */
+    .para h4 {
+        position: static; /* Fixed positioning mobile par kaam nahi karegi */
+        margin-top: 20px;
+    }
+
+    /* Footer - Stacking columns */
+    .footer {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .about, .features, .email {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .about h1, .features h1, .email h1 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .about p, .features ul {
+        margin-left: 0;
+    }
+
+    .email input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+}
+
